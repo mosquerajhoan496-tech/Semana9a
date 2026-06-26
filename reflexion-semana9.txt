@@ -1,0 +1,7 @@
+Las plataformas tecnológicas que utilizan las comunidades deben funcionar de forma estable y segura para garantizar un servicio confiable a los usuarios. 
+Un servidor estable evita interrupciones y permite que las personas accedan a la información cuando la necesiten.
+Además, la seguridad protege los datos y evita accesos no autorizados. 
+El monitoreo y los registros de actividad ayudan a detectar errores y solucionarlos rápidamente. 
+También permiten mejorar el rendimiento del sistema con el tiempo. 
+Comprender el funcionamiento de un servidor es importante porque constituye la base de muchas aplicaciones web. 
+Esta práctica me permitió conocer cómo crear y ejecutar un servidor con Node.js y Express, así como entender la importancia de los puertos, los logs y la estabilidad en una aplicación.
